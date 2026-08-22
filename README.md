@@ -20,10 +20,12 @@ Daily Python practice as I build my fundamentals — part of my journey toward G
 ## What's here 📂
 Small exercises, problems, and mini-projects as I work through core Python concepts — starting with basics, moving toward data structures, OOP, and beyond.
 
+
 ## Progress Log 📈
 | Day | Topic | File |
 |-----|-------|------|
 | 1   | Lists & Dictionaries | [day1_practice.py](./day1_practice.py) |
+| 2   | Loops & Functions | [day2.py](./day2.py) |
 
 ## About me 👋
 First-year AI/ML student, learning by doing.  No zero days. 🔥
