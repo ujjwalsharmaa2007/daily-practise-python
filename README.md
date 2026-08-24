@@ -26,6 +26,7 @@ Small exercises, problems, and mini-projects as I work through core Python conce
 |-----|-------|------|
 | 1   | Lists & Dictionaries | [day1_practice.py](./day1_practice.py) |
 | 2   | Loops & Functions | [day2.py](./day2.py) |
+| 3   | Arrays - Find Largest Element (DSA) | [day2.py](./day2.py) |
 
 ## About me 👋
 First-year AI/ML student, learning by doing.  No zero days. 🔥
